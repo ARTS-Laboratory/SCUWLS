@@ -147,6 +147,7 @@ void logData() {
   float avgDist = total / num;
 
   // record the ambient temperature, humidity, pressure
+  float busvoltage = analogRead(A0)*0.00978;
   float temp = bme.readTemperature();
   float humidity = bme.readHumidity();
   float pressure = bme.readPressure() / 100.0F;
@@ -178,6 +179,7 @@ void logData() {
   Serial.print(temp); Serial.print(",");
   Serial.print(humidity); Serial.print(",");
   Serial.print(pressure); Serial.print(",");
+  Serial.print(busvoltage); Serial.print("V");
 
   Serial.println("");
   ////Serial.print("Complete! Elapsed time: "); ////Serial.print(timeElapsed - prevTimeElapsed); ////Serial.println(" ms");

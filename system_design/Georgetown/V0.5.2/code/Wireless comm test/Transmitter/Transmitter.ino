@@ -16,9 +16,9 @@ void setup() {
   }
 
   radio.openWritingPipe(address);
-  radio.setPALevel(RF24_PA_LOW);
+  radio.setPALevel(RF24_PA_MAX);
   radio.setDataRate(RF24_250KBPS);
-  radio.setChannel(108);
+  radio.setChannel(113);
   radio.stopListening();
 
   Serial.println("Transmitter Ready");

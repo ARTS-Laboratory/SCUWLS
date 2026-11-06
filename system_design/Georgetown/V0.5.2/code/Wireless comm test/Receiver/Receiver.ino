@@ -21,7 +21,7 @@ void setup() {
   radio.openReadingPipe(1, address);
   radio.setPALevel(RF24_PA_MAX);
   radio.setDataRate(RF24_250KBPS);
-  radio.setChannel(108);
+  radio.setChannel(113);
   radio.startListening();
 
   Serial.println("Receiver Ready");
