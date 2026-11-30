@@ -33,9 +33,9 @@ unsigned long prevTimeElapsed = 0;
 
 // Returns the sleep interval in seconds based on LiPo voltage
 unsigned long getDynamicInterval(float voltage) {
-  if (voltage >= 8) return 10;        // 15 min
-  else if (voltage >= 7.4) return 10;  // 15 min
-  else return 10;                  // 15 hours
+  if (voltage >= 8) return 5*60;        // 15 min
+  else if (voltage >= 7.4) return 5*60;  // 15 min
+  else return 5*60;                  // 15 hours
 }
 
 void setup() {
